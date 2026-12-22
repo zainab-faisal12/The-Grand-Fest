@@ -1,0 +1,35 @@
+
+PROJECT NAME: The Grand Fest
+PROJECT TYPE: Event Promotion Page
+
+PROMPT 1: BUSINESS IDENTITY
+
+Create a creative and attractive identity for an event
+called The Grand Fest. It should be a fun and exciting
+event with music, games and entertainment.
+
+
+PROMPT 2: SECTION HEADINGS AND CONTENT
+
+Generate simple and attractive headings and short
+paragraphs for the following website sections:
+Home, About Us, Event Schedule, Gallery and Contact Us.
+
+
+PROMPT 3: EVENT DESCRIPTION
+
+Write an attractive description for a festival that
+includes music, live performances, games and activities.
+Keep the language simple and engaging.
+
+
+PROMPT 4: CONTACT INFORMATION
+
+Generate sample contact information for an event
+website, including an email address and phone number.
+
+
+PROMPT 5: WEBSITE DESIGN
+
+Suggest a modern colour combination for an event
+promotion website using purple, cream and orange.
